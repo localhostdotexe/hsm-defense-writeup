@@ -457,12 +457,7 @@ type C:\Users\Administrator\Desktop\root.txt
 
 ![root flag](images/57-root-flag.png)
 
-## Flags
 
-```
-User: FLAG[<user_flag>]
-Root: FLAG[<root_flag>]
-```
 
 ## Summary
 
